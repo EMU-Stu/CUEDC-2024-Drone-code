@@ -82,7 +82,7 @@ CUEDC-2024-Drone-code/
 mkdir -p ~/drone_ws/src
 cd ~/drone_ws/src
 # 将本仓库所有内容放入 src 目录
-git clone https://github.com/EMU-Stu/CUEDC-2024-Drone-code.git .
+git clone https://github.com/UEM-Stu/CUEDC-2024-Drone-code.git .
 ```
 
 ### 2. 安装依赖与编译
